@@ -45,6 +45,10 @@ Where the guide speaks of the pack, read the files the skill names.
   that names a border.
 - **An order or a promise held only in a Rationale,** which no rule
   delivers.
+- **A reason in the wrong place:** a reason in the Rationale of a
+  feature or capability that justifies one rule only, which that rule's
+  own Rationale should hold; or a reason several rules' Rationales
+  share, which their feature's should hold.
 - **Terms that nearly coincide,** or a word used both as a term and in
   its everyday sense.
 - **A chain of rules, or rows repeated across rules,** that one rule

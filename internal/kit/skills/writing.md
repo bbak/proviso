@@ -205,6 +205,12 @@ text lines up, then its Examples table.
   concerns; why the amendment is made now goes into the commit message,
   which stays bound to that amendment and is found by `git log` on the
   element's file.
+- A reason that justifies one rule goes into that rule's Rationale, not
+  its feature's or capability's: there it changes or goes with the rule,
+  where in the feature's it would stay behind. A feature's Rationale
+  says why the feature decides as a whole as it does.
+- When a reason joins a Rationale, read the whole Rationale and leave it
+  one argument, rather than appending a sentence.
 
 ### Holes to look for
 
